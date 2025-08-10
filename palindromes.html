@@ -1,0 +1,24 @@
+
+<html>
+<head>
+    
+    <title>Palindromes 100-200</title>
+</head>
+<body>
+    <h1>Palindromes between 100 and 200</h1>
+    <button onclick="findPalindromes()">Show Palindromes</button>
+    <p id="result"></p>
+
+    <script>
+        function findPalindromes() {
+            const palindromes = [];
+            for (let num = 100; num <= 200; num++) {
+                if (num.toString() === num.toString().split('').reverse().join('')) {
+                    palindromes.push(num);
+                }
+            }
+            document.getElementById('result').textContent = 'Palindromes: ' + palindromes.join(', ');
+        }
+    </script>
+</body>
+</html>
